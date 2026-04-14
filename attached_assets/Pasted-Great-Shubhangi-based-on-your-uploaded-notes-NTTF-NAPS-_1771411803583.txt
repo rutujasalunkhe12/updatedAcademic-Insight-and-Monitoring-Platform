@@ -1,0 +1,243 @@
+Great 👍 Shubhangi, based on your uploaded notes (NTTF, NAPS, semester, exams, eligibility, marks upload, OJT, attendance, etc.), I have prepared a complete ERP flowchart structure for:
+
+✅ Admin Login
+
+✅ Student Login
+
+✅ NAPS / Diploma (Mechatronics) Management
+
+✅ Semester, Exam, Marks, Eligibility, Certificate
+
+✅ Attendance + OJT + Academics
+
+You can directly use this flow to design your website project.
+
+🔷 1️⃣ MAIN ERP FLOW (Overall System)
+START
+   ↓
+ERP Login Page
+   ↓
+Select Role
+   → Admin Login
+   → Student Login
+
+🔷 2️⃣ ADMIN LOGIN FLOWCHART
+Admin Login
+   ↓
+Dashboard
+   ↓
+-------------------------------------------------
+| 1. Batch Management                          |
+| 2. Student Management                        |
+| 3. Semester Management                       |
+| 4. Attendance Management                     |
+| 5. Exam & Marks Management                   |
+| 6. Eligibility Management                    |
+| 7. Certificate Generation                    |
+| 8. Reports & Analytics                       |
+| 9. ERP Settings                              |
+-------------------------------------------------
+
+🔹 2.1 Batch Management
+Create Batch
+   → Batch Name
+   → Branch (Mechatronics / Automobile / Mfg Tech)
+   → 12th / ITI Category
+   → Start Date (e.g., 18 Feb)
+   → End Date
+   → Max Students (50 per batch)
+   ↓
+Assign Trainer
+   ↓
+Save Batch
+
+🔹 2.2 Student Management
+Add Student
+   → Personal Details
+   → Education (12th / ITI)
+   → NAPS ID
+   → Aadhaar / Contact
+   → Branch Selection
+   → Batch Allotment
+   ↓
+Upload Documents
+   ↓
+Save
+
+🔹 2.3 Semester Management
+Create Semester
+   → Semester 1 to Semester 6
+   → Duration (6 months each)
+   → Subjects
+   → Exam Type (Internal / OJT / Final)
+   ↓
+Save
+
+🔹 2.4 Attendance Management
+Select Batch
+   ↓
+Mark Attendance
+   → Classroom Training (1 day/week)
+   → OJT (6 days working)
+   ↓
+Generate Attendance %
+
+
+✔ Attendance linked to eligibility
+✔ Shop Attendance tracking
+✔ Leave entry
+
+🔹 2.5 Exam & Marks Management
+Create Exam
+   → Semester
+   → Subject
+   → Exam Date
+   ↓
+Upload Marks (Excel Template)
+   ↓
+System Calculate:
+   → Total Marks
+   → OJT Marks
+   → Internal Marks
+   ↓
+Generate Result
+
+🔹 2.6 Eligibility Management
+Check Criteria:
+   → Attendance %
+   → No Backlog
+   → Minimum Marks
+   → Discipline Record
+   ↓
+Eligible / Not Eligible
+   ↓
+Update Eligible List
+
+🔹 2.7 Certificate Generation
+Select Batch
+   ↓
+Select Eligible Students
+   ↓
+Generate Diploma Certificate
+   ↓
+Download / Print
+
+🔷 3️⃣ STUDENT LOGIN FLOWCHART
+Student Login
+   ↓
+Dashboard
+   ↓
+-------------------------------------
+| 1. Profile                        |
+| 2. Attendance                     |
+| 3. Semester Subjects              |
+| 4. Exam Schedule                  |
+| 5. Marks / Results                |
+| 6. Eligibility Status             |
+| 7. Certificate Download           |
+| 8. CSR Activities                 |
+| 9. ETO (Extra Training Hours)     |
+-------------------------------------
+
+🔹 Student Features Explained
+✅ Profile
+
+Personal details
+
+Branch
+
+Batch
+
+NAPS Category
+
+✅ Attendance
+
+Classroom attendance
+
+OJT attendance
+
+Percentage
+
+✅ Semester Details
+
+Sem 1 to Sem 6
+
+Subjects list
+
+Module details
+
+✅ Exam Section
+
+Upcoming exam
+
+Offline exam notice
+
+1 Month schedule display
+
+✅ Marks & Result
+
+Internal marks
+
+OJT marks
+
+Total result
+
+Pass/Fail
+
+✅ Eligibility Status
+
+Eligible / Not Eligible
+
+Reason display
+
+✅ Certificate
+
+Download Diploma Certificate (PDF)
+
+🔷 4️⃣ DATABASE MODULE STRUCTURE (Important for Your Project)
+
+You will need these tables:
+
+Admin Table
+
+Student Table
+
+Batch Table
+
+Semester Table
+
+Subject Table
+
+Attendance Table
+
+Exam Table
+
+Marks Table
+
+Eligibility Table
+
+Certificate Table
+
+🔷 5️⃣ NAPS / NTTF Based Structure (From Your Notes)
+
+System Should Handle:
+
+✔ 12th / ITI Students
+✔ Diploma in Mechatronics
+✔ 3 Years (6 Semesters)
+✔ 50 Students Per Batch
+✔ 6 Days OJT + 1 Day Classroom
+✔ Stipend tracking
+✔ Insurance tracking
+✔ Trainer : Trainee ratio (1:50 or 1:60)
+
+🔷 6️⃣ Homepage Structure for ERP
+Header:
+   NAPS - NTTF ERP Portal
+
+Buttons:
+   [Admin Login]
+   [Student Login]
+
+Footer:
+   Contact | About | Helpdesk

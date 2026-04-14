@@ -1,0 +1,217 @@
+Build a full-stack Academic ERP + Performance Management System 
+for a technical training institute offering Diploma in Mechatronics 
+and Diploma in Automobile Manufacturing Technology.
+
+⚙️ Tech Stack:
+- Backend: Python (Flask)
+- Frontend: HTML, CSS, Bootstrap
+- Database: SQLite
+- Authentication: Role-based login
+- Folder structure: Clean MVC structure
+- Must run locally on Replit
+
+-----------------------------------------
+SYSTEM OVERVIEW
+-----------------------------------------
+
+The institute has:
+
+1. Two entry types:
+   - 12th pass → 3 year program (6 semesters)
+   - ITI pass → 2 year lateral entry
+
+2. Around 50 students per batch
+3. 6 months per semester
+4. 83 staff members
+5. Trainer : Trainee ratio 1:50–1:60
+6. Daily 2 classes (9:30–11:00 AM and 7:00–8:00 AM)
+
+-----------------------------------------
+ROLES
+-----------------------------------------
+
+Create 4 user roles:
+
+1. Admin
+2. Trainer
+3. Student
+4. Placement Officer
+
+-----------------------------------------
+MODULES REQUIRED
+-----------------------------------------
+
+1️⃣ AUTHENTICATION SYSTEM
+- Secure login/logout
+- Role-based dashboard redirection
+
+-----------------------------------------
+
+2️⃣ BATCH MANAGEMENT MODULE
+
+Admin can:
+- Create batch
+- Select branch (Mechatronics / Automobile)
+- Select entry type (12th / ITI)
+- Assign semester
+- Assign trainer
+- Set intake capacity (default 50)
+
+-----------------------------------------
+
+3️⃣ STUDENT MANAGEMENT
+
+Admin can:
+- Add student
+- Assign batch
+- Upload documents
+- Track attendance
+- Track insurance status
+
+Student can:
+- View profile
+- View attendance
+- View semester performance
+- View eligibility status
+
+-----------------------------------------
+
+4️⃣ NIAPS PERFORMANCE SYSTEM
+
+Track:
+- Quiz marks
+- Rewards
+- Lecture attendance
+- Overall performance score
+
+Show:
+- Performance analytics
+- Semester performance summary
+- Rank within batch
+
+-----------------------------------------
+
+5️⃣ ERP ACADEMIC MODULE
+
+Admin/Trainer can:
+- Upload semester subjects
+- Define subject code
+- Define exam type (Preunit / Semester / Assignment / OJT)
+- Upload marks using template
+- Generate eligibility list
+
+Eligibility rules:
+- Attendance ≥ 75%
+- No backlog OR passing marks in all subjects
+
+-----------------------------------------
+
+6️⃣ EXAM MANAGEMENT MODULE
+
+Features:
+- Create exam
+- Assign subjects
+- Enter marks
+- Upload marks via CSV template
+- Generate batch result
+- Auto-calculate GPA
+- Mark student as eligible/not eligible
+
+-----------------------------------------
+
+7️⃣ ATTENDANCE MODULE
+
+Trainer can:
+- Mark daily attendance
+- View attendance percentage
+
+System should:
+- Auto-calculate attendance %
+- Flag below 75%
+
+-----------------------------------------
+
+8️⃣ PLACEMENT MODULE
+
+Placement Officer can:
+- Add hiring partner
+- Record manpower supply
+- Record placed students
+- Track placement status
+
+Student can:
+- View placement status
+- Download certificate after course completion
+
+-----------------------------------------
+
+9️⃣ CERTIFICATE GENERATION
+
+System should:
+- Generate certificate (PDF)
+- Only for eligible + passed students
+- Include:
+   - Student name
+   - Branch
+   - Entry type
+   - Duration
+   - Grade
+   - Completion status
+
+-----------------------------------------
+
+🔟 REPORTS DASHBOARD
+
+Admin Dashboard should show:
+- Total students
+- Total batches
+- Eligible students
+- Not eligible students
+- Placement rate
+- Average attendance
+- Semester performance analytics
+
+-----------------------------------------
+
+DATABASE TABLES
+
+Design tables for:
+- users
+- students
+- trainers
+- batches
+- subjects
+- exams
+- marks
+- attendance
+- eligibility
+- placements
+- hiring_partners
+
+-----------------------------------------
+
+UI REQUIREMENTS
+
+- Clean Bootstrap design
+- Sidebar navigation
+- Dashboard cards
+- Charts using Chart.js
+- Mobile responsive
+
+-----------------------------------------
+
+DELIVERABLES
+
+1. Full working Flask project
+2. requirements.txt
+3. Database auto-creation
+4. Sample demo data
+5. Instructions to run
+6. Folder structure explanation
+7. No Replit branding shown in UI
+
+-----------------------------------------
+
+Make the system modular, scalable and easy to extend.
+Include comments in code.
+Ensure everything works without external paid APIs.

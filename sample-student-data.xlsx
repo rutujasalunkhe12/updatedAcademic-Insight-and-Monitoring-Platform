@@ -1,0 +1,11 @@
+SR No	Quess Batch No	Ticket No	PRN	DOA in PCU	Full Name	Date Of Birth	Contact Number	E-Mail ID/ G-Mail Id	Qualification/Education	Trade/ Stream/ Branch	10th Percentage	12th / ITI Percentage	10th	12th	ITI	Adhar Card	Pan Card	Photo	LC/TC	Pending documents	File Received	Admission Process Complited (Yes/No)	Remark	Course Transfer
+1	B001	T001000	PRN2025000	09/04/2025	Aarav Patel	11/07/2002	9876543210	aarav.patel@gmail.com	Diploma	Automobile	64%	99%	✓	✓	✗	✓	✓	✓	✓	Aadhar Card, LC	Complete	Yes	Needs Follow-up	Requested
+2	B001	T001001	PRN2025001	30/12/2025	Diya Gupta	08/01/2004	9876543211	diya.gupta@gmail.com	ITI Pass	Mechatronics	75%	96%	✓	✓	✗	✓	✓	✓	✓	Aadhar Card, LC	Partial	No	Needs Follow-up	No
+3	B001	T001002	PRN2025002	30/09/2025	Rohan Reddy	14/09/2004	9876543212	rohan.reddy@gmail.com	Diploma	Automobile	62%	69%	✓	✓	✗	✓	✓	✓	✓	None	Partial	No	Pending Verification	No
+4	B001	T001003	PRN2025003	08/03/2025	Ishaan Gupta	14/05/2004	9876543213	ishaan.gupta@gmail.com	Diploma	Mechanical	98%	67%	✓	✓	✗	✓	✓	✓	✓	None	Partial	No	Pending Verification	No
+5	B001	T001004	PRN2025004	28/01/2025	Ananya Jain	25/10/2002	9876543214	ananya.jain@gmail.com	ITI Pass	Automobile	77%	56%	✓	✓	✗	✓	✓	✓	✓	None	Complete	Yes	Regular	Requested
+6	B001	T001005	PRN2025005	22/10/2025	Vihaan Patel	05/01/2001	9876543215	vihaan.patel@gmail.com	12th Pass	Automobile	63%	62%	✓	✓	✗	✓	✓	✓	✓	Aadhar Card, LC	Complete	No	Regular	No
+7	B001	T001006	PRN2025006	09/04/2025	Aditi Sharma	26/07/2002	9876543216	aditi.sharma@gmail.com	12th Pass	Mechatronics	63%	92%	✓	✓	✗	✓	✓	✓	✓	Aadhar Card, LC	Complete	Yes	Needs Follow-up	No
+8	B001	T001007	PRN2025007	19/08/2025	Kabir Sharma	15/03/2001	9876543217	kabir.sharma@gmail.com	ITI Pass	Mechanical	70%	74%	✓	✓	✗	✓	✓	✓	✓	None	Complete	Yes	Needs Follow-up	No
+9	B001	T001008	PRN2025008	25/07/2025	Myra Jain	15/02/2002	9876543218	myra.jain@gmail.com	Diploma	Electrical	63%	89%	✓	✓	✗	✓	✓	✓	✓	None	Partial	Yes	Pending Verification	No
+10	B001	T001009	PRN2025009	21/05/2025	Reyansh Singh	07/04/2004	9876543219	reyansh.singh@gmail.com	Graduate	Automobile	89%		✓	✓	✗	✓	✓	✓	✓	None	Partial	No	Pending Verification	No
